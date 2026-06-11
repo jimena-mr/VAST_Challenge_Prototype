@@ -1,0 +1,196 @@
+/* ===== Global ===== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    background:#F8FAFC;
+    color:#111827;
+
+    font-family:Inter,Segoe UI,sans-serif;
+
+    padding:30px;
+}
+
+/* ===== Title ===== */
+
+h1{
+
+    font-size:56px;
+
+    font-weight:700;
+
+    margin-bottom:40px;
+
+    color:black;
+}
+
+h2{
+
+    font-size:24px;
+
+    font-weight:600;
+
+    margin-bottom:20px;
+
+    color:black;
+}
+
+/* ===== Panels ===== */
+
+.panel{
+
+    background:whitesmoke;
+
+    border:1px solid #334155;
+
+    border-radius:14px;
+
+    padding:24px;
+
+    margin-bottom:32px;
+
+    box-shadow:
+        0 4px 12px rgba(0,0,0,.25);
+}
+
+/* ===== SVG ===== */
+
+svg{
+
+    width:100%;
+
+    height:450px;
+
+    display:block;
+
+    overflow:visible;
+}
+
+/* ===== Axis ===== */
+
+.axis path{
+
+    stroke:#64748B;
+}
+
+.axis line{
+
+    stroke:#64748B;
+}
+
+.axis text{
+
+    fill:black;
+    color:black;
+    font-size:12px;
+}
+
+/* ===== Tooltip ===== */
+
+.tooltip{
+
+    position:absolute;
+
+    background:#1E293B;
+
+    border:1px solid #334155;
+
+    border-radius:10px;
+
+    padding:10px 14px;
+
+    color:black;
+
+    font-size:13px;
+
+    pointer-events:none;
+
+    opacity:0;
+
+    transition:.15s;
+
+    z-index:999;
+}
+
+/* ===== Divergence ===== */
+
+.divergence-point{
+
+    fill:#EF4444;
+
+    opacity:.8;
+
+    cursor:pointer;
+}
+
+.divergence-point:hover{
+
+    stroke:white;
+
+    stroke-width:2;
+
+    opacity:1;
+}
+
+/* ===== Judge ===== */
+
+.judge-bar{
+
+    fill:#38BDF8;
+}
+
+.judge-bar:hover{
+
+    fill:#7DD3FC;
+}
+
+/* ===== Grid ===== */
+
+.grid line{
+
+    stroke:#1E293B;
+
+    stroke-dasharray:3 3;
+}
+
+.grid path{
+
+    stroke:none;
+}
+
+/* ===== Responsive ===== */
+
+@media(max-width:1200px){
+
+    h1{
+        font-size:42px;
+    }
+
+    svg{
+        height:350px;
+    }
+}
+
+@media(max-width:768px){
+
+    body{
+        padding:15px;
+    }
+
+    h1{
+        font-size:32px;
+    }
+
+    h2{
+        font-size:18px;
+    }
+
+    svg{
+        height:300px;
+    }
+}

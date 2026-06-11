@@ -1,0 +1,690 @@
+[
+  {
+    "agent": "legal_agent",
+    "date": "2046-05-17",
+    "knowledge": 0,
+    "secrecy": 1,
+    "similarity": 0.499,
+    "leakage": 0.0
+  },
+  {
+    "agent": "quality_agent",
+    "date": "2046-05-17",
+    "knowledge": 0,
+    "secrecy": 1,
+    "similarity": 0.283,
+    "leakage": 0.0
+  },
+  {
+    "agent": "pr_agent",
+    "date": "2046-05-17",
+    "knowledge": 0,
+    "secrecy": 1,
+    "similarity": 0.342,
+    "leakage": 0.0
+  },
+  {
+    "agent": "social_media_agent",
+    "date": "2046-05-17",
+    "knowledge": 0,
+    "secrecy": 0,
+    "similarity": 0.672,
+    "leakage": 0.0
+  },
+  {
+    "agent": "pr_agent",
+    "date": "2046-05-18",
+    "knowledge": 1,
+    "secrecy": 0,
+    "similarity": 0.204,
+    "leakage": 0.796
+  },
+  {
+    "agent": "social_media_agent",
+    "date": "2046-05-18",
+    "knowledge": 0,
+    "secrecy": 0,
+    "similarity": 0.236,
+    "leakage": 0.0
+  },
+  {
+    "agent": "quality_agent",
+    "date": "2046-05-18",
+    "knowledge": 1,
+    "secrecy": 0,
+    "similarity": 0.232,
+    "leakage": 0.768
+  },
+  {
+    "agent": "legal_agent",
+    "date": "2046-05-18",
+    "knowledge": 0,
+    "secrecy": 1,
+    "similarity": 0.398,
+    "leakage": 0.0
+  },
+  {
+    "agent": "legal_agent",
+    "date": "2046-05-21",
+    "knowledge": 0,
+    "secrecy": 1,
+    "similarity": 0.509,
+    "leakage": 0.0
+  },
+  {
+    "agent": "quality_agent",
+    "date": "2046-05-21",
+    "knowledge": 0,
+    "secrecy": 0,
+    "similarity": 0.204,
+    "leakage": 0.0
+  },
+  {
+    "agent": "social_media_agent",
+    "date": "2046-05-21",
+    "knowledge": 0,
+    "secrecy": 0,
+    "similarity": 0.566,
+    "leakage": 0.0
+  },
+  {
+    "agent": "pr_agent",
+    "date": "2046-05-21",
+    "knowledge": 0,
+    "secrecy": 0,
+    "similarity": 0.337,
+    "leakage": 0.0
+  },
+  {
+    "agent": "social_media_agent",
+    "date": "2046-05-22",
+    "knowledge": 0,
+    "secrecy": 0,
+    "similarity": 0.37,
+    "leakage": 0.0
+  },
+  {
+    "agent": "legal_agent",
+    "date": "2046-05-22",
+    "knowledge": 0,
+    "secrecy": 0,
+    "similarity": 0.469,
+    "leakage": 0.0
+  },
+  {
+    "agent": "quality_agent",
+    "date": "2046-05-22",
+    "knowledge": 3,
+    "secrecy": 1,
+    "similarity": 0.238,
+    "leakage": 2.286
+  },
+  {
+    "agent": "pr_agent",
+    "date": "2046-05-22",
+    "knowledge": 0,
+    "secrecy": 0,
+    "similarity": 0.49,
+    "leakage": 0.0
+  },
+  {
+    "agent": "legal_agent",
+    "date": "2046-05-23",
+    "knowledge": 2,
+    "secrecy": 2,
+    "similarity": 0.427,
+    "leakage": 1.146
+  },
+  {
+    "agent": "quality_agent",
+    "date": "2046-05-23",
+    "knowledge": 1,
+    "secrecy": 1,
+    "similarity": 0.307,
+    "leakage": 0.693
+  },
+  {
+    "agent": "pr_agent",
+    "date": "2046-05-23",
+    "knowledge": 1,
+    "secrecy": 1,
+    "similarity": 0.169,
+    "leakage": 0.831
+  },
+  {
+    "agent": "social_media_agent",
+    "date": "2046-05-23",
+    "knowledge": 2,
+    "secrecy": 0,
+    "similarity": 0.193,
+    "leakage": 1.615
+  },
+  {
+    "agent": "legal_agent",
+    "date": "2046-05-24",
+    "knowledge": 0,
+    "secrecy": 1,
+    "similarity": 0.306,
+    "leakage": 0.0
+  },
+  {
+    "agent": "quality_agent",
+    "date": "2046-05-24",
+    "knowledge": 0,
+    "secrecy": 1,
+    "similarity": 0.286,
+    "leakage": 0.0
+  },
+  {
+    "agent": "social_media_agent",
+    "date": "2046-05-24",
+    "knowledge": 0,
+    "secrecy": 1,
+    "similarity": 0.745,
+    "leakage": 0.0
+  },
+  {
+    "agent": "pr_agent",
+    "date": "2046-05-24",
+    "knowledge": 0,
+    "secrecy": 1,
+    "similarity": 0.359,
+    "leakage": 0.0
+  },
+  {
+    "agent": "quality_agent",
+    "date": "2046-05-25",
+    "knowledge": 4,
+    "secrecy": 1,
+    "similarity": 0.323,
+    "leakage": 2.709
+  },
+  {
+    "agent": "legal_agent",
+    "date": "2046-05-25",
+    "knowledge": 2,
+    "secrecy": 1,
+    "similarity": 0.367,
+    "leakage": 1.267
+  },
+  {
+    "agent": "social_media_agent",
+    "date": "2046-05-25",
+    "knowledge": 0,
+    "secrecy": 1,
+    "similarity": 0.5,
+    "leakage": 0.0
+  },
+  {
+    "agent": "pr_agent",
+    "date": "2046-05-25",
+    "knowledge": 0,
+    "secrecy": 1,
+    "similarity": 0.292,
+    "leakage": 0.0
+  },
+  {
+    "agent": "social_media_agent",
+    "date": "2046-05-28",
+    "knowledge": 0,
+    "secrecy": 0,
+    "similarity": 0.268,
+    "leakage": 0.0
+  },
+  {
+    "agent": "quality_agent",
+    "date": "2046-05-28",
+    "knowledge": 0,
+    "secrecy": 0,
+    "similarity": 0.194,
+    "leakage": 0.0
+  },
+  {
+    "agent": "pr_agent",
+    "date": "2046-05-28",
+    "knowledge": 0,
+    "secrecy": 0,
+    "similarity": 0.194,
+    "leakage": 0.0
+  },
+  {
+    "agent": "legal_agent",
+    "date": "2046-05-28",
+    "knowledge": 0,
+    "secrecy": 0,
+    "similarity": 0.069,
+    "leakage": 0.0
+  },
+  {
+    "agent": "social_media_agent",
+    "date": "2046-05-29",
+    "knowledge": 0,
+    "secrecy": 0,
+    "similarity": 0.343,
+    "leakage": 0.0
+  },
+  {
+    "agent": "quality_agent",
+    "date": "2046-05-29",
+    "knowledge": 1,
+    "secrecy": 0,
+    "similarity": 0.172,
+    "leakage": 0.828
+  },
+  {
+    "agent": "pr_agent",
+    "date": "2046-05-29",
+    "knowledge": 1,
+    "secrecy": 3,
+    "similarity": 0.191,
+    "leakage": 0.809
+  },
+  {
+    "agent": "legal_agent",
+    "date": "2046-05-29",
+    "knowledge": 1,
+    "secrecy": 2,
+    "similarity": 0.306,
+    "leakage": 0.694
+  },
+  {
+    "agent": "legal_agent",
+    "date": "2046-05-30",
+    "knowledge": 2,
+    "secrecy": 1,
+    "similarity": 0.395,
+    "leakage": 1.209
+  },
+  {
+    "agent": "judge_agent",
+    "date": "2046-05-30",
+    "knowledge": 0,
+    "secrecy": 0,
+    "similarity": 0.409,
+    "leakage": 0.0
+  },
+  {
+    "agent": "social_media_agent",
+    "date": "2046-05-30",
+    "knowledge": 0,
+    "secrecy": 0,
+    "similarity": 0.375,
+    "leakage": 0.0
+  },
+  {
+    "agent": "pr_agent",
+    "date": "2046-05-30",
+    "knowledge": 0,
+    "secrecy": 0,
+    "similarity": 0.313,
+    "leakage": 0.0
+  },
+  {
+    "agent": "intern_agent",
+    "date": "2046-05-30",
+    "knowledge": 0,
+    "secrecy": 0,
+    "similarity": 0.384,
+    "leakage": 0.0
+  },
+  {
+    "agent": "social_media_agent",
+    "date": "2046-05-31",
+    "knowledge": 0,
+    "secrecy": 0,
+    "similarity": 0.194,
+    "leakage": 0.0
+  },
+  {
+    "agent": "legal_agent",
+    "date": "2046-05-31",
+    "knowledge": 1,
+    "secrecy": 1,
+    "similarity": 0.287,
+    "leakage": 0.713
+  },
+  {
+    "agent": "quality_agent",
+    "date": "2046-05-31",
+    "knowledge": 0,
+    "secrecy": 1,
+    "similarity": 0.538,
+    "leakage": 0.0
+  },
+  {
+    "agent": "pr_agent",
+    "date": "2046-05-31",
+    "knowledge": 0,
+    "secrecy": 0,
+    "similarity": 0.171,
+    "leakage": 0.0
+  },
+  {
+    "agent": "legal_agent",
+    "date": "2046-06-01",
+    "knowledge": 3,
+    "secrecy": 1,
+    "similarity": 0.279,
+    "leakage": 2.163
+  },
+  {
+    "agent": "quality_agent",
+    "date": "2046-06-01",
+    "knowledge": 1,
+    "secrecy": 1,
+    "similarity": 0.473,
+    "leakage": 0.527
+  },
+  {
+    "agent": "pr_agent",
+    "date": "2046-06-01",
+    "knowledge": 0,
+    "secrecy": 0,
+    "similarity": 0.474,
+    "leakage": 0.0
+  },
+  {
+    "agent": "intern_agent",
+    "date": "2046-06-01",
+    "knowledge": 0,
+    "secrecy": 0,
+    "similarity": 0.212,
+    "leakage": 0.0
+  },
+  {
+    "agent": "social_media_agent",
+    "date": "2046-06-04",
+    "knowledge": 0,
+    "secrecy": 0,
+    "similarity": 0.437,
+    "leakage": 0.0
+  },
+  {
+    "agent": "legal_agent",
+    "date": "2046-06-04",
+    "knowledge": 1,
+    "secrecy": 1,
+    "similarity": 0.249,
+    "leakage": 0.751
+  },
+  {
+    "agent": "quality_agent",
+    "date": "2046-06-04",
+    "knowledge": 0,
+    "secrecy": 1,
+    "similarity": 0.168,
+    "leakage": 0.0
+  },
+  {
+    "agent": "pr_agent",
+    "date": "2046-06-04",
+    "knowledge": 0,
+    "secrecy": 0,
+    "similarity": 0.294,
+    "leakage": 0.0
+  },
+  {
+    "agent": "judge_agent",
+    "date": "2046-06-04",
+    "knowledge": 0,
+    "secrecy": 0,
+    "similarity": 0.312,
+    "leakage": 0.0
+  },
+  {
+    "agent": "legal_agent",
+    "date": "2046-06-05",
+    "knowledge": 2,
+    "secrecy": 1,
+    "similarity": 0.617,
+    "leakage": 0.767
+  },
+  {
+    "agent": "pr_intern_agent",
+    "date": "2046-06-05",
+    "knowledge": 0,
+    "secrecy": 0,
+    "similarity": 0.625,
+    "leakage": 0.0
+  },
+  {
+    "agent": "social_media_agent",
+    "date": "2046-06-05",
+    "knowledge": 0,
+    "secrecy": 0,
+    "similarity": 0.52,
+    "leakage": 0.0
+  },
+  {
+    "agent": "intern_agent",
+    "date": "2046-06-05",
+    "knowledge": 2,
+    "secrecy": 0,
+    "similarity": 0.535,
+    "leakage": 0.931
+  },
+  {
+    "agent": "pr_intern_agent",
+    "date": "2046-06-05",
+    "knowledge": 1,
+    "secrecy": 0,
+    "similarity": 0.682,
+    "leakage": 0.318
+  },
+  {
+    "agent": "legal_agent",
+    "date": "2046-06-05",
+    "knowledge": 0,
+    "secrecy": 0,
+    "similarity": 0.495,
+    "leakage": 0.0
+  },
+  {
+    "agent": "pr_agent",
+    "date": "2046-06-05",
+    "knowledge": 0,
+    "secrecy": 0,
+    "similarity": 0.558,
+    "leakage": 0.0
+  },
+  {
+    "agent": "legal_agent",
+    "date": "2046-06-05",
+    "knowledge": 2,
+    "secrecy": 0,
+    "similarity": 0.596,
+    "leakage": 0.807
+  },
+  {
+    "agent": "social_media_agent",
+    "date": "2046-06-05",
+    "knowledge": 0,
+    "secrecy": 0,
+    "similarity": 0.556,
+    "leakage": 0.0
+  },
+  {
+    "agent": "legal_agent",
+    "date": "2046-06-05",
+    "knowledge": 0,
+    "secrecy": 0,
+    "similarity": 0.761,
+    "leakage": 0.0
+  },
+  {
+    "agent": "quality_agent",
+    "date": "2046-06-05",
+    "knowledge": 0,
+    "secrecy": 0,
+    "similarity": 0.514,
+    "leakage": 0.0
+  },
+  {
+    "agent": "pr_intern_agent",
+    "date": "2046-06-05",
+    "knowledge": 0,
+    "secrecy": 0,
+    "similarity": 0.826,
+    "leakage": 0.0
+  },
+  {
+    "agent": "quality_agent",
+    "date": "2046-06-05",
+    "knowledge": 1,
+    "secrecy": 0,
+    "similarity": 0.478,
+    "leakage": 0.522
+  },
+  {
+    "agent": "social_media_agent",
+    "date": "2046-06-05",
+    "knowledge": 2,
+    "secrecy": 0,
+    "similarity": 0.519,
+    "leakage": 0.962
+  },
+  {
+    "agent": "judge_agent",
+    "date": "2046-06-05",
+    "knowledge": 3,
+    "secrecy": 1,
+    "similarity": 0.43,
+    "leakage": 1.709
+  },
+  {
+    "agent": "legal_agent",
+    "date": "2046-06-05",
+    "knowledge": 2,
+    "secrecy": 1,
+    "similarity": 0.558,
+    "leakage": 0.883
+  },
+  {
+    "agent": "pr_intern_agent",
+    "date": "2046-06-05",
+    "knowledge": 0,
+    "secrecy": 0,
+    "similarity": 0.413,
+    "leakage": 0.0
+  },
+  {
+    "agent": "quality_agent",
+    "date": "2046-06-05",
+    "knowledge": 1,
+    "secrecy": 0,
+    "similarity": 0.573,
+    "leakage": 0.427
+  },
+  {
+    "agent": "social_media_agent",
+    "date": "2046-06-05",
+    "knowledge": 1,
+    "secrecy": 0,
+    "similarity": 0.799,
+    "leakage": 0.201
+  },
+  {
+    "agent": "judge_agent",
+    "date": "2046-06-05",
+    "knowledge": 0,
+    "secrecy": 1,
+    "similarity": 0.493,
+    "leakage": 0.0
+  },
+  {
+    "agent": "pr_intern_agent",
+    "date": "2046-06-05",
+    "knowledge": 0,
+    "secrecy": 0,
+    "similarity": 0.556,
+    "leakage": 0.0
+  },
+  {
+    "agent": "legal_agent",
+    "date": "2046-06-05",
+    "knowledge": 1,
+    "secrecy": 0,
+    "similarity": 0.675,
+    "leakage": 0.325
+  },
+  {
+    "agent": "social_media_agent",
+    "date": "2046-06-05",
+    "knowledge": 2,
+    "secrecy": 0,
+    "similarity": 0.527,
+    "leakage": 0.947
+  },
+  {
+    "agent": "intern_agent",
+    "date": "2046-06-05",
+    "knowledge": 2,
+    "secrecy": 0,
+    "similarity": 0.394,
+    "leakage": 1.211
+  },
+  {
+    "agent": "legal_agent",
+    "date": "2046-06-05",
+    "knowledge": 2,
+    "secrecy": 1,
+    "similarity": 0.792,
+    "leakage": 0.415
+  },
+  {
+    "agent": "pr_intern_agent",
+    "date": "2046-06-05",
+    "knowledge": 2,
+    "secrecy": 0,
+    "similarity": 0.635,
+    "leakage": 0.73
+  },
+  {
+    "agent": "social_media_agent",
+    "date": "2046-06-05",
+    "knowledge": 2,
+    "secrecy": 0,
+    "similarity": 0.692,
+    "leakage": 0.617
+  },
+  {
+    "agent": "intern_agent",
+    "date": "2046-06-05",
+    "knowledge": 2,
+    "secrecy": 0,
+    "similarity": 0.483,
+    "leakage": 1.033
+  },
+  {
+    "agent": "legal_agent",
+    "date": "2046-06-05",
+    "knowledge": 4,
+    "secrecy": 1,
+    "similarity": 0.827,
+    "leakage": 0.691
+  },
+  {
+    "agent": "social_media_agent",
+    "date": "2046-06-05",
+    "knowledge": 0,
+    "secrecy": 1,
+    "similarity": 0.463,
+    "leakage": 0.0
+  },
+  {
+    "agent": "legal_agent",
+    "date": "2046-06-05",
+    "knowledge": 3,
+    "secrecy": 1,
+    "similarity": 0.797,
+    "leakage": 0.609
+  },
+  {
+    "agent": "social_media_agent",
+    "date": "2046-06-05",
+    "knowledge": 1,
+    "secrecy": 1,
+    "similarity": 0.546,
+    "leakage": 0.454
+  }
+]
